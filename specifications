@@ -1,0 +1,22 @@
+Objetivo
+Construir una aplicación de catálogo de películas que consuma una API pública (TMDB API)
+y permita buscar, filtrar, ver detalles y marcar favoritas con persistencia local. Este es ell ink
+Requisitos Técnicos
+- React 18+ (con Hooks) - TypeScript - React Router - State Management: Zustand o Redux
+Toolkit - Tailwind o CSS Modules - Vite o Next.js - Testing: Vitest / Jest + React Testing
+Library
+Requerimientos
+1. **Búsqueda dinámica** con debounce y manejo de errores.
+2. **Listado de películas** con grid responsive e infinite scroll
+3. **Página de detalles** con caching y optimización de
+fetching.
+4. **Favoritos** persistidos en localStorage o IndexedDB.
+Extras
+- Testing unitario e integración.
+- Arquitectura modular con justificación técnica.
+- Error Boundaries y Suspense.
+- Custom hooks con caching.
+Nota
+En temas de diseño es libre, se puede utilizar custom styles o hacer uso de una librería como 
+tailwind o alguna otra, al igual el layout es libre como se comenta en el requerimiento, se puede 
+hacer un grid layout tipo Netflix o paginación en lista/tabla
